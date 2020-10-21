@@ -4,7 +4,7 @@ Welcome to Chisel's resource of information related to the Chisel mod!
 
 ### Downloads
 
-The official downloads on the [Curseforge project](http://minecraft.curseforge.com/projects/chisel). People who like to live dangerously can try out our unstable, untested, and highly volatile builds on our [Jenkins](http://ci.tterrag.com/job/Chisel/). 
+The official downloads are on the [CurseForge project](http://minecraft.curseforge.com/projects/chisel). People who like to live dangerously can try out our unstable, untested, and highly volatile builds on our [Jenkins](http://ci.tterrag.com/job/Chisel/). 
 
 ## Chisel, the Minecraft Mod for your Decorative Tastes
 
